@@ -1,0 +1,36 @@
+import { View, Text, TouchableOpacity } from 'react-native';
+import React from 'react';
+import { styles } from './styles';
+import { LeftArrow } from '../../../../utils/icons/index';
+
+export default function TimePicker({
+    value,
+    incrementTimeValue,
+    decrementTimeValue,
+}: {
+    value: number;
+    incrementTimeValue: () => void;
+    decrementTimeValue: () => void;
+}) {
+    return (
+        <View style={styles.row}>
+            <View style={styles.rowContainer}>
+                <Text style={styles.textStyle}>{value}</Text>
+                <View>
+                    <TouchableOpacity
+                        style={styles.dropdown}
+                        onPress={incrementTimeValue}
+                        activeOpacity={0.9}>
+                        <LeftArrow />
+                    </TouchableOpacity>
+                    <TouchableOpacity
+                        onPress={decrementTimeValue}
+                        activeOpacity={0.9}
+                        style={styles.dropdown}>
+                        <LeftArrow />
+                    </TouchableOpacity>
+                </View>
+            </View>
+        </View>
+    );
+}

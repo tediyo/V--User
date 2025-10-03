@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "115344362355",
+    "project_id": "binget-ride-passenger",
+    "storage_bucket": "binget-ride-passenger.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:115344362355:android:802becf313b0aad3cc5306",
+        "android_client_info": {
+          "package_name": "com.BingetRideUser"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "115344362355-20r8s0gumf82ep7688kls74vom9u3tn5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.BingetRideUser",
+            "certificate_hash": "f257fe95927685b01bb5992697114a98ad543c3f"
+          }
+        },
+        {
+          "client_id": "115344362355-3ba6j5dc1o0fer4g45sqfhu1u9jqp6lh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARgImJ2ApNNsLWAWWRCJsNU10Z8eae2Ms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "115344362355-3ba6j5dc1o0fer4g45sqfhu1u9jqp6lh.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

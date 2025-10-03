@@ -1,0 +1,21 @@
+[debug] [2024-11-01T11:31:35.942Z] ----------------------------------------------------------------------
+[debug] [2024-11-01T11:31:35.944Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\tesfa\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2024-11-01T11:31:35.945Z] CLI Version:   13.23.1
+[debug] [2024-11-01T11:31:35.945Z] Platform:      win32
+[debug] [2024-11-01T11:31:35.945Z] Node Version:  v20.16.0
+[debug] [2024-11-01T11:31:35.945Z] Time:          Fri Nov 01 2024 14:31:35 GMT+0300 (East Africa Time)
+[debug] [2024-11-01T11:31:35.945Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2024-11-01T11:31:35.950Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2024-11-01T11:31:35.951Z] > authorizing via signed-in user (tesfayeyeabsira0@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  D:\via-ride-user\binget-ride-user
+
